@@ -1,46 +1,68 @@
-# Machine learning algorithms
-A collection of minimal and clean implementations of machine learning algorithms.
+# MLAlgorithms
 
-### Why?
-This project is targeting people who want to learn internals of ml algorithms or implement them from scratch.  
-The code is much easier to follow than the optimized libraries and easier to play with.  
-All algorithms are implemented in Python, using numpy, scipy and autograd.  
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-### Implemented:
-* [Deep learning (MLP, CNN, RNN, LSTM)](mla/neuralnet)
-* [Linear regression, logistic regression](mla/linear_models.py)
-* [Random Forests](mla/ensemble/random_forest.py)
-* [Support vector machine (SVM) with kernels (Linear, Poly, RBF)](mla/svm)
-* [K-Means](mla/kmeans.py)
-* [Gaussian Mixture Model](mla/gaussian_mixture.py)
-* [K-nearest neighbors](mla/knn.py)
-* [Naive bayes](mla/naive_bayes.py)
-* [Principal component analysis (PCA)](mla/pca.py)
-* [Factorization machines](mla/fm.py)
-* [Restricted Boltzmann machine (RBM)](mla/rbm.py)
-* [t-Distributed Stochastic Neighbor Embedding (t-SNE)](mla/tsne.py)
-* [Gradient Boosting trees (also known as GBDT, GBRT, GBM, XGBoost)](mla/ensemble/gbm.py)
-* [Reinforcement learning (Deep Q learning)](mla/rl)
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
+
+## At a glance
+
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | yes |
+| CI workflow | no |
+| Dockerfile | yes |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
+
+## Technology stack
 
 
-### Installation
-        git clone https://github.com/rushter/MLAlgorithms
-        cd MLAlgorithms
-        pip install scipy numpy
-        pip install .
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-### How to run examples without installation
-        cd MLAlgorithms
-        python -m examples.linear_models
+## Architecture
 
-### How to run examples within Docker
-        cd MLAlgorithms
-        docker build -t mlalgorithms .
-        docker run --rm -it mlalgorithms bash
-        python -m examples.linear_models
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
 
-### Contributing
+### Request flow
 
-Your contributions are always welcome!  
-Feel free to improve existing code, documentation or implement new algorithm.  
-Please open an issue to propose your changes if they are big enough.  
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
